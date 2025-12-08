@@ -12,5 +12,6 @@
 **/*.o
 **/*.hi
 
-# Inputs
+# Inputs but not example inputs
 **/*.txt
+!**/*e.txt

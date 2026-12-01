@@ -15,3 +15,7 @@
 # Inputs but not example inputs
 **/*.txt
 !**/*e.txt
+
+# New language new me. 🐦‍🔥 Transgemer 🏳️‍⚧️
+
+aoc2026/target

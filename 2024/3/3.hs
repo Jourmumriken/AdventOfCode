@@ -1,4 +1,5 @@
-import Prelude
+import Text.Regex.TDFA
+
 
 -- this is redundant -_-
 formatContent :: String -> String
@@ -11,7 +12,7 @@ extractMul :: String -> [(Int,Int)]
 extractMul xs = go xs []
     where
         go s@(x:xs) acc 
-            | take 3 s == "mul" = undefined 
+            | "someText" =~ "patern" = undefined 
             | otherwise = go xs acc
 
 -- TODO: learn regex or smth to extract and parse the nums
